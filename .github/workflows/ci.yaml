@@ -2,6 +2,10 @@ name: CI
 
 on: [push, pull_request]
 
+# The changelog job asks for write access itself
+permissions:
+  contents: read
+
 jobs:
   # Detect whether Java server code has changed, so it can be skipped
   changes:
